@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@100..900&display=swap");
+
+* {
+  padding: 0px;
+  margin: 0px;
+}
+body {
+  height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(233, 47%, 7%);
+}
+
+main {
+  width: 280px;
+  background-color: hsl(244, 38%, 16%);
+  border-radius: 10px;
+  height: fit-content;
+}
+
+article:first-child {
+  height: 200px;
+  border-radius: 10px 10px 0px 0px;
+  position: relative;
+  background-color: hsl(277, 64%, 61%);
+}
+
+article:first-child > img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px 10px 0px 0px;
+  mix-blend-mode: multiply;
+  opacity: 0.75;
+}
+
+article:last-child {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+
+  text-align: center;
+  color: white;
+  border-radius: 20px;
+  height: fit-content;
+}
+
+article > h2 {
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  font-family: "Inter";
+  margin-bottom: 15px;
+  font-size: 20px;
+  padding: 0px 20px;
+}
+article > h2 > span {
+  text-transform: capitalize;
+  color: hsl(277, 64%, 61%);
+}
+article > p {
+  font-size: 14px;
+  font-family: "Inter";
+  font-weight: 300;
+  margin-bottom: 40px;
+  line-height: 25px;
+}
+article > div > div {
+  margin-bottom: 20px;
+}
+article > div > div > h4 {
+  font-family: "Lexend Deca", sans-serif;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+article:last-child > div > div:last-child > h4 {
+  text-transform: uppercase;
+}
+article > div > div > p {
+  font-family: "Lexend Deca";
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 200;
+  letter-spacing: 2px;
+}
+
+/* 
+display flex-direction width height
+padding , margin, fontsize 
+*/
+@media screen and (min-width: 1240px) {
+  main {
+    display: flex;
+    flex-direction: row-reverse;
+    width: 60%;
+    height: 300px;
+  }
+  article {
+    width: 100%;
+  }
+  article:first-child {
+    height: 100%;
+    border-top-left-radius: 0px;
+    border-bottom-left-radius: 0px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  article:first-child > img {
+    position: relative;
+  }
+  article:last-child {
+    justify-content: center;
+    align-items: center;
+    text-align: start;
+    padding: 40px 80px 40px 40px;
+  }
+  article:last-child > h2 {
+    padding: 0;
+    text-align: start;
+    width: 100%;
+    font-size: 24px;
+  }
+  article:last-child > div {
+    display: flex;
+    width: 100%;
+    justify-content: start;
+  }
+  article:last-child > div > div {
+    margin-right: 40px;
+  }
+  article:last-child > div > div > h4 {
+    font-size: 20px;
+  }
+  article:last-child > div > div > p {
+    font-size: 10px;
+  }
+}
+@media screen and (min-width: 1440px) {
+  main {
+    height: 400px;
+  }
+}
+
+@media screen and (min-width: 1540px) {
+  main {
+    height: 500px;
+  }
+}
